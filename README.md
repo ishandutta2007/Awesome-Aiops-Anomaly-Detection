@@ -119,6 +119,18 @@ The global AIOps and Event Intelligence market is estimated at **$15.5B–$17.8B
 
 Contributions are welcome! Please ensure any added open-source project includes its GitHub star badge (`style=social&color=white`) linking to `/stargazers` and is placed in star-count descending order.
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Aiops-Anomaly-Detection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Aiops-Anomaly-Detection&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AIOps & Anomaly Detection**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing your favorite AIOps or anomaly detection tools
+- 📢 **Sharing** it with your SRE, DevOps, and Data Engineering communities
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
 ## 📄 License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
